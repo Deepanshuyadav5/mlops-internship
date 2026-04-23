@@ -1,0 +1,23 @@
+2026-04-23T05:57:29 | INFO     | ============================================================
+2026-04-23T05:57:29 | INFO     | JOB START | 2026-04-23T00:27:29.514879+00:00
+2026-04-23T05:57:29 | INFO     | ============================================================
+2026-04-23T05:57:29 | INFO     | Step 1/5: Loading config from 'config.yaml'
+2026-04-23T05:57:29 | INFO     | Config loaded and validated successfully
+2026-04-23T05:57:29 | INFO     |   seed   = 42
+2026-04-23T05:57:29 | INFO     |   window = 5
+2026-04-23T05:57:29 | INFO     |   version= v1
+2026-04-23T05:57:29 | INFO     | Step 2/5: Random seed set to 42
+2026-04-23T05:57:29 | INFO     | Step 3/5: Loading dataset from 'data.csv'
+2026-04-23T05:57:29 | INFO     | Dataset loaded: 10000 rows, 7 columns
+2026-04-23T05:57:29 | DEBUG    | Columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-04-23T05:57:29 | INFO     | Step 4/5: Computing rolling mean (window=5)
+2026-04-23T05:57:29 | INFO     | Rolling mean computed (window=5). NaN rows (first 4): 4
+2026-04-23T05:57:29 | INFO     | Step 5/5: Generating binary signal
+2026-04-23T05:57:29 | INFO     | Signal generated. Total signals=1: 4989, signals=0: 5011
+2026-04-23T05:57:29 | INFO     | ----------------------------------------
+2026-04-23T05:57:29 | INFO     | METRICS SUMMARY
+2026-04-23T05:57:29 | INFO     |   rows_processed : 10000
+2026-04-23T05:57:29 | INFO     |   signal_rate    : 0.4989
+2026-04-23T05:57:29 | INFO     |   latency_ms     : 24
+2026-04-23T05:57:29 | INFO     | ----------------------------------------
+2026-04-23T05:57:29 | INFO     | JOB END   | status=success | 2026-04-23T00:27:29.540174+00:00
